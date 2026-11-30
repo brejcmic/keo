@@ -10476,6 +10476,177 @@
 			)
 		)
 	)
+	(footprint "Resistor_SMD:R_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "77ec189a-45bb-4dac-a9dc-4a770cebe3ab")
+		(at 108.556 105.7665 90)
+		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
+		(property "Reference" "R43"
+			(at 0 -1.65 90)
+			(layer "F.SilkS")
+			(uuid "eda52220-0a55-4ea6-b2f0-0fb01bc93018")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 0 1.65 90)
+			(layer "F.Fab")
+			(uuid "9c383320-776e-4d3d-b552-a95d9a70c2f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9188112-a331-414e-b6c2-c15f2cba95bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b108623-e6a7-4d5b-bb5c-7303207f2fb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 90)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "93b93411-233f-4531-8c0f-4149edaac698")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17414"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ca7390c-4fb6-428c-ac5e-d042f2ab6e75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/30c24f11-8a8d-4972-9e28-b56f2ce9fbb2")
+		(sheetname "/")
+		(sheetfile "pwm_generator.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.227064 -0.735)
+			(end 0.227064 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "172f3161-b291-4ce5-84ad-65e3340c0b83")
+		)
+		(fp_line
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "122682c7-e437-48a1-b509-09fde944f32a")
+		)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "fb891f08-b12e-42a1-a972-66156703c300")
+		)
+		(fp_rect
+			(start -1 -0.625)
+			(end 1 0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "f148fbd7-de39-49f4-a41f-aeec1b00de93")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "d8c36437-6fb5-4982-8ae1-3877741129f3")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.9125 0 90)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "GND")
+			(pintype "passive")
+			(uuid "440a6273-fa27-459b-953c-28ecebc65e50")
+		)
+		(pad "2" smd roundrect
+			(at 0.9125 0 90)
+			(size 1.025 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.243902)
+			(net "/Triangle Wave Generator/~{TRIGGER}")
+			(pintype "passive")
+			(uuid "58ffb43a-0fdc-4c2d-b31b-9617b3b40b54")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "78190bb7-f538-4d65-bca2-96d5c6cb1925")
@@ -15198,7 +15369,7 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
-		(path "/a5b19535-b593-4e77-a2e7-e2deed80f8ea")
+		(path "/80dcf7cd-4123-4b9a-a1e5-a60906300770")
 		(sheetname "/")
 		(sheetfile "pwm_generator.kicad_sch")
 		(units
@@ -17483,7 +17654,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R14"
-			(at -3.556 0 90)
+			(at 0 -1.651 90)
 			(layer "F.SilkS")
 			(uuid "2f19e40d-1ffc-4852-ae90-27c8ee56cba8")
 			(effects
@@ -24375,6 +24546,14 @@
 		(uuid "c339ec3d-1224-4baf-802c-fd9ce1b31ca6")
 	)
 	(segment
+		(start 108.556 106.679)
+		(end 108.556 107.521)
+		(width 0.508)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "c51c5fa4-c5d5-41fb-951e-ec9eb793f931")
+	)
+	(segment
 		(start 148.058 101.044)
 		(end 147.164 101.044)
 		(width 0.508)
@@ -24845,6 +25024,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "f00487b6-20cb-48db-8043-07b1483e98bb")
+	)
+	(via
+		(at 108.556 107.521)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "f1d71283-825f-4a0c-aa10-9b1f685068d7")
 	)
 	(via
 		(at 162.0915 115.9085)
@@ -28185,22 +28372,6 @@
 		(uuid "0155e833-c7b9-486a-a6b5-c80e0627e0e0")
 	)
 	(segment
-		(start 108.556 104.346)
-		(end 109.064 104.854)
-		(width 0.508)
-		(layer "F.Cu")
-		(net "/Triangle Wave Generator/~{TRIGGER}")
-		(uuid "1b5a667a-00c1-4032-8852-0931b36c0b93")
-	)
-	(segment
-		(start 109.064 104.854)
-		(end 113.382 104.854)
-		(width 0.508)
-		(layer "F.Cu")
-		(net "/Triangle Wave Generator/~{TRIGGER}")
-		(uuid "1b7f19c9-45cc-4c39-b7ae-6b1b789fdbab")
-	)
-	(segment
 		(start 119.224 96.1145)
 		(end 121.256 96.1145)
 		(width 0.508)
@@ -28217,20 +28388,20 @@
 		(uuid "5666516f-8087-4453-9ae4-bff2422bc23e")
 	)
 	(segment
+		(start 108.556 104.854)
+		(end 113.636 104.854)
+		(width 0.508)
+		(layer "F.Cu")
+		(net "/Triangle Wave Generator/~{TRIGGER}")
+		(uuid "7fc4f555-0334-43d8-88a9-cb63eb060894")
+	)
+	(segment
 		(start 113.636 104.854)
 		(end 115.16 104.854)
 		(width 0.508)
 		(layer "F.Cu")
 		(net "/Triangle Wave Generator/~{TRIGGER}")
 		(uuid "8175ff4e-24a6-4407-a3fd-e182a9307db4")
-	)
-	(segment
-		(start 113.636 104.854)
-		(end 113.382 104.854)
-		(width 0.508)
-		(layer "F.Cu")
-		(net "/Triangle Wave Generator/~{TRIGGER}")
-		(uuid "855270d8-2c77-4cbc-87a8-62764c75f5ea")
 	)
 	(segment
 		(start 113.636 102.6895)
@@ -28257,20 +28428,20 @@
 		(uuid "a07d4630-4383-4781-a9d2-51ea027c6053")
 	)
 	(segment
+		(start 108.556 104.854)
+		(end 108.556 102.7185)
+		(width 0.508)
+		(layer "F.Cu")
+		(net "/Triangle Wave Generator/~{TRIGGER}")
+		(uuid "c14063ac-27e0-4a9c-a752-02ca22e09163")
+	)
+	(segment
 		(start 117.7 101.044)
 		(end 119.035 101.044)
 		(width 0.508)
 		(layer "F.Cu")
 		(net "/Triangle Wave Generator/~{TRIGGER}")
 		(uuid "c728f2b2-3f86-43e3-a2be-d8994baea64b")
-	)
-	(segment
-		(start 108.556 102.7185)
-		(end 108.556 104.346)
-		(width 0.508)
-		(layer "F.Cu")
-		(net "/Triangle Wave Generator/~{TRIGGER}")
-		(uuid "ca6af7e8-037f-4c00-b507-52f7fc89f1c9")
 	)
 	(segment
 		(start 117.192 102.822)

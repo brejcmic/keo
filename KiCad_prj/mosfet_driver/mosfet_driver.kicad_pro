@@ -775,7 +775,7 @@
         "uuid": "affe9f01-beaf-4b8a-b5ac-1888fb444f62"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-30,#PWR34-36,C1-13,D1-6,FID1-2,J1-3,J6,R1-19,TP1-13,U1-4",
+    "used_designators": "#FLG1-2,#PWR1-32,#PWR34-36,C1-15,D1-6,FID1-2,J1-3,J6,R1-19,TP1-13,U1-4",
     "variants": []
   },
   "sheets": [
