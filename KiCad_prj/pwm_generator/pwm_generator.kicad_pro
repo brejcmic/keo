@@ -560,7 +560,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
+    "net_colors": null,
     "netclass_assignments": {
       "/CHA": [
         "Logic"

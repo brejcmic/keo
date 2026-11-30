@@ -3195,7 +3195,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "10k"
 			(at 158.75 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3757,7 +3757,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "10k"
 			(at 158.75 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5519,7 +5519,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "10k"
 			(at 158.75 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5778,7 +5778,7 @@
 				)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "10k"
 			(at 146.05 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6256,7 +6256,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "10k"
 			(at 158.75 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6756,7 +6756,7 @@
 				)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "10k"
 			(at 146.05 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7257,7 +7257,7 @@
 				)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "10k"
 			(at 146.05 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7655,7 +7655,7 @@
 				)
 			)
 		)
-		(property "Value" "10R"
+		(property "Value" "10k"
 			(at 146.05 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
