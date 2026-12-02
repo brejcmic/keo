@@ -2538,7 +2538,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Half Bridge L/HIN")
+			(net "/Half Bridge L/LIN")
 			(pinfunction "~{CHB}_8")
 			(pintype "output")
 			(uuid "61604855-8556-403b-9d1e-a06f03fa7616")
@@ -2560,7 +2560,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/Half Bridge L/LIN")
+			(net "/Half Bridge L/HIN")
 			(pinfunction "CHB_10")
 			(pintype "output")
 			(uuid "c85a4743-9177-4717-a548-258948fb5278")
@@ -3367,7 +3367,7 @@
 				)
 			)
 		)
-		(property "Value" "1m"
+		(property "Value" "ATCA-08-681M-V"
 			(at 0 23.2 0)
 			(layer "F.Fab")
 			(uuid "b9f23022-8a92-41a9-a475-f1423e525558")
@@ -3961,7 +3961,7 @@
 				)
 			)
 		)
-		(property "Value" "1m"
+		(property "Value" "ATCA-08-681M-V"
 			(at 0 23.2 0)
 			(layer "F.Fab")
 			(uuid "b51445e4-d4db-44f6-a996-458356288be0")

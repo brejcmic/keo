@@ -1551,7 +1551,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 88.9) (xy 207.01 88.9)
+			(xy 207.01 88.9) (xy 212.09 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1561,7 +1561,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 88.9) (xy 194.31 88.9)
+			(xy 179.07 88.9) (xy 199.39 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1865,7 +1865,7 @@
 	)
 	(hierarchical_label "HBOUT"
 		(shape output)
-		(at 207.01 88.9 0)
+		(at 212.09 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2096,7 +2096,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 198.12 88.9 90)
+		(at 203.2 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2107,7 +2107,7 @@
 		(fields_autoplaced yes)
 		(uuid "581c7259-66a9-4f19-bf23-144da05ccb79")
 		(property "Reference" "L1"
-			(at 198.12 83.82 90)
+			(at 203.2 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2116,8 +2116,8 @@
 				)
 			)
 		)
-		(property "Value" "1m"
-			(at 198.12 86.36 90)
+		(property "Value" "ATCA-08-681M-V"
+			(at 203.2 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2127,7 +2127,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L54.0mm_W23.8mm_P20.10mm_Bourns_5700"
-			(at 198.12 88.9 0)
+			(at 203.2 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2138,7 +2138,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 88.9 0)
+			(at 203.2 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2149,7 +2149,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 198.12 88.9 0)
+			(at 203.2 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
