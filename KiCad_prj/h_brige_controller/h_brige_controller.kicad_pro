@@ -430,7 +430,7 @@
         "uuid": "7e4c96a3-79c0-43a3-88bf-0e97d63a78e4"
       }
     ],
-    "used_designators": "#PWR1-31,C1-16,R1-10,U1-7",
+    "used_designators": "#PWR1-47,C1-28,R1-18,U1-10",
     "variants": []
   },
   "sheets": [
@@ -441,6 +441,18 @@
     [
       "4b4d44ab-7bb5-4245-b62b-4c0c928ef5ba",
       "Measurement"
+    ],
+    [
+      "90d30046-331d-4cd6-9916-ec7a07175f01",
+      "Filter BP"
+    ],
+    [
+      "825c8c33-2372-476e-a4f8-eb8c96cdb346",
+      "Filter LP I_{L}"
+    ],
+    [
+      "d1aa1da8-d9ca-4390-b984-3c0fa49ede7b",
+      "Filter LP U_{C}"
     ]
   ],
   "text_variables": {},

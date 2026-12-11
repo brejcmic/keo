@@ -1916,6 +1916,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:-5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "-5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"-5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "-5V_0_0"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "-5V_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy 0.762 1.27) (xy 0 2.54) (xy -0.762 1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -2154,12 +2269,6 @@
 		(uuid "089859d5-e7ce-40f5-8f4e-00790a958a67")
 	)
 	(junction
-		(at 184.15 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0fe5f753-3aca-4e63-8e6a-99510b5622e3")
-	)
-	(junction
 		(at 78.74 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2196,6 +2305,12 @@
 		(uuid "5a843d96-4f30-4431-a37e-bc29ab69e79c")
 	)
 	(junction
+		(at 184.15 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5db75000-1cce-4f95-9c95-272a9bfc1448")
+	)
+	(junction
 		(at 156.21 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2218,12 +2333,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7be13dfc-d474-454f-b2b8-b168b885505a")
-	)
-	(junction
-		(at 184.15 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "83a74453-1018-4444-8ba6-0aebd07b3a02")
 	)
 	(junction
 		(at 167.64 142.24)
@@ -2272,6 +2381,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cd3c953e-dae4-4cf7-86b6-83a295f6e20c")
+	)
+	(junction
+		(at 184.15 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0df413e-1e82-4927-a666-9bfd59a9180c")
 	)
 	(junction
 		(at 167.64 160.02)
@@ -3255,6 +3370,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:-5V")
+		(at 184.15 99.06 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d0c0b45-5979-4d4b-a019-67b27ab135a6")
+		(property "Reference" "#PWR021"
+			(at 187.96 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-5V"
+			(at 180.34 99.0599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-32_W15.24mm"
+			(at 184.15 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-5V\""
+			(at 184.15 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "31f12ae4-e4c7-4128-b58a-80b373b62409")
+		)
+		(instances
+			(project "h_brige_controller"
+				(path "/7e4c96a3-79c0-43a3-88bf-0e97d63a78e4/4b4d44ab-7bb5-4245-b62b-4c0c928ef5ba"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 184.15 69.85 90)
 		(unit 1)
@@ -3356,7 +3550,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "1n"
 			(at 171.45 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4154,7 +4348,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "1n"
 			(at 171.45 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4286,6 +4480,85 @@
 			(project "h_brige_controller"
 				(path "/7e4c96a3-79c0-43a3-88bf-0e97d63a78e4/4b4d44ab-7bb5-4245-b62b-4c0c928ef5ba"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:-5V")
+		(at 184.15 154.94 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "436eb3a1-e160-4a92-a102-a1a08fb81acf")
+		(property "Reference" "#PWR027"
+			(at 187.96 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "-5V"
+			(at 180.34 154.9399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-32_W15.24mm"
+			(at 184.15 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-5V\""
+			(at 184.15 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c59a55f-645c-4905-872d-fc89dd21899a")
+		)
+		(instances
+			(project "h_brige_controller"
+				(path "/7e4c96a3-79c0-43a3-88bf-0e97d63a78e4/4b4d44ab-7bb5-4245-b62b-4c0c928ef5ba"
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -4521,85 +4794,6 @@
 			(project "h_brige_controller"
 				(path "/7e4c96a3-79c0-43a3-88bf-0e97d63a78e4/4b4d44ab-7bb5-4245-b62b-4c0c928ef5ba"
 					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 184.15 154.94 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "578cb4e2-ce82-4fb6-b2f6-b8dc784de732")
-		(property "Reference" "#PWR027"
-			(at 187.96 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 180.34 154.9399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 184.15 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "affff64c-e094-4553-907c-d137f5c41d56")
-		)
-		(instances
-			(project "h_brige_controller"
-				(path "/7e4c96a3-79c0-43a3-88bf-0e97d63a78e4/4b4d44ab-7bb5-4245-b62b-4c0c928ef5ba"
-					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -5339,7 +5533,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "1n"
 			(at 171.45 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6097,7 +6291,7 @@
 				)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 187.96 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6416,7 +6610,7 @@
 				)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 187.96 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6496,7 +6690,7 @@
 				)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 187.96 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6549,85 +6743,6 @@
 			(project "h_brige_controller"
 				(path "/7e4c96a3-79c0-43a3-88bf-0e97d63a78e4/4b4d44ab-7bb5-4245-b62b-4c0c928ef5ba"
 					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 184.15 99.06 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b913b14c-fe54-4b1a-bff8-d4ee550cbeae")
-		(property "Reference" "#PWR030"
-			(at 187.96 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 180.34 99.0599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 184.15 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d199975f-9ce1-4e10-9625-3414baf326b2")
-		)
-		(instances
-			(project "h_brige_controller"
-				(path "/7e4c96a3-79c0-43a3-88bf-0e97d63a78e4/4b4d44ab-7bb5-4245-b62b-4c0c928ef5ba"
-					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -7415,7 +7530,7 @@
 				)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 187.96 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7574,7 +7689,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "1n"
 			(at 171.45 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
