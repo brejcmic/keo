@@ -4862,6 +4862,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 153.67 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "49a0ba46-68c0-4369-a1e3-fb6d89d63e92")
 		)
@@ -5096,6 +5107,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C49678"
+			(at 275.59 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 275.59 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -5354,6 +5376,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 215.9 149.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "eece9efe-7564-47f5-a988-7b015297e297")
 		)
@@ -5447,6 +5480,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 132.08 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3ebe7b4b-0c63-47e7-abc8-a4012077f36a")
 		)
@@ -5519,6 +5563,17 @@
 			)
 		)
 		(property "Description" "test point (alternative flag-style design)"
+			(at 153.67 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 153.67 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -5676,6 +5731,17 @@
 			)
 		)
 		(property "Description" "test point (alternative flag-style design)"
+			(at 153.67 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 153.67 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -5854,6 +5920,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 116.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3a88c839-e569-4f85-a89c-75420d6cda2c")
 		)
@@ -5935,6 +6012,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C17561"
+			(at 215.9 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 215.9 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -6114,6 +6202,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 245.11 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "039613f5-ca3f-467f-a3c5-156e53911745")
 		)
@@ -6205,6 +6304,17 @@
 			)
 		)
 		(property "TME Part #" "LM2665M6/NOPB"
+			(at 55.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 55.88 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6320,6 +6430,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 172.72 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e7a21adc-c52c-4921-ae92-a2db1bf4d006")
 		)
@@ -6401,6 +6522,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C5605"
+			(at 204.47 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 204.47 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6540,6 +6672,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 266.7 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a44b1c4d-c24c-48fd-8af1-e6bbbcb86583")
 		)
@@ -6621,6 +6764,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C5605"
+			(at 189.23 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 189.23 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6750,6 +6904,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 113.03 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "70e0d229-2b8a-4837-badb-961e867e800e")
 		)
@@ -6830,6 +6995,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C49678"
+			(at 104.14 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 104.14 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6933,6 +7109,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 232.41 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a61602da-5db9-434d-9472-2d8b4f783d1b")
 		)
@@ -7026,6 +7213,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 187.96 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0e7098f4-eece-4202-819c-9dbcac3a526e")
 		)
@@ -7108,6 +7306,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 113.03 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "74f4eec3-3c2d-4e03-b1ae-77b7f7a78e31")
 		)
@@ -7177,6 +7386,17 @@
 			)
 		)
 		(property "Description" "test point (alternative flag-style design)"
+			(at 153.67 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 153.67 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -7276,6 +7496,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 24.13 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "04367ceb-0a8b-40d0-96e4-b038c7f34e1d")
 		)
@@ -7357,6 +7588,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C5605"
+			(at 189.23 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 189.23 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -7482,6 +7724,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 22.86 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "6a50a077-8d99-40bf-986b-ecf3586460d0")
 		)
@@ -7587,6 +7840,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C5605"
+			(at 204.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 204.47 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7706,6 +7970,17 @@
 			)
 		)
 		(property "Description" "test point (alternative flag-style design)"
+			(at 113.03 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 113.03 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -7883,6 +8158,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 189.23 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "041d7354-eca9-4dc9-a1b6-c48d04fabb7a")
 		)
@@ -8000,6 +8286,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C17561"
+			(at 215.9 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 215.9 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -8575,6 +8872,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 241.3 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "95a1d2bf-6ad3-490e-8b9d-38fae8201aa1")
 		)
@@ -8901,6 +9209,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 215.9 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8b8c0da6-5f99-4046-b3a4-2d82be7f561f")
 		)
@@ -8982,6 +9301,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C17561"
+			(at 215.9 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 215.9 82.55 90)
 			(hide yes)
 			(show_name no)
@@ -9084,6 +9414,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 83.82 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6f8a73b8-20c6-41b2-b47f-656811d82946")
 		)
@@ -9167,6 +9508,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C5605"
+			(at 203.2 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 203.2 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9294,6 +9646,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C17561"
+			(at 215.9 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 215.9 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -9465,6 +9828,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 113.03 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "54ba5f85-7531-4aad-ab28-c23857466f21")
 		)
@@ -9566,6 +9940,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 152.4 49.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "92511c7f-e42a-4016-a8f4-4e4e23b417cc")
 		)
@@ -9635,6 +10020,17 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 274.32 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 274.32 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9792,6 +10188,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 152.4 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "caef6f85-dc39-4710-814a-94bc791d01d6")
 		)
@@ -9877,6 +10284,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C181103"
+			(at 116.84 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 116.84 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -10138,6 +10556,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 36.83 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a76d04da-0023-4f92-a793-4dbffa11f20d")
 		)
@@ -10376,6 +10805,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 153.67 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5f13fb96-6c1c-466b-af77-7ecc428746e5")
 		)
@@ -10532,6 +10972,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C1790"
+			(at 252.73 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 252.73 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -10704,6 +11155,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 113.03 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "55ca07c7-d0df-46a8-b345-3f9bac401f38")
 		)
@@ -10861,6 +11323,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C5605"
+			(at 204.47 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 204.47 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11058,6 +11531,17 @@
 			)
 		)
 		(property "Description" "test point (alternative flag-style design)"
+			(at 113.03 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 113.03 166.37 0)
 			(hide yes)
 			(show_name no)

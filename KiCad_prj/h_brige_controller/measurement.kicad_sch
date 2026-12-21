@@ -2262,6 +2262,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Převod napětí 1:1"
+		(exclude_from_sim no)
+		(at 175.006 115.316 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "19890b70-5388-4a28-99c1-6d52e0409be7")
+	)
+	(text "Převod proudu pro 0,01 ohm bočník je 0,2 V/A"
+		(exclude_from_sim no)
+		(at 175.006 59.182 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5860fb6b-de2e-4422-8c4a-43ef3b85831a")
+	)
 	(junction
 		(at 110.49 125.73)
 		(diameter 0)
@@ -3310,7 +3330,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "39k"
 			(at 158.75 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3951,7 +3971,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "39k"
 			(at 158.75 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5713,7 +5733,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 158.75 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5972,7 +5992,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "4k7"
 			(at 146.05 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6450,7 +6470,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 158.75 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6871,7 +6891,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "16k"
 			(at 146.05 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7372,7 +7392,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "4k7"
 			(at 146.05 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7770,7 +7790,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "16k"
 			(at 146.05 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)

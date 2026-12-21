@@ -499,193 +499,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:LL4148"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LL4148"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_MiniMELF"
-				(at 0 -4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.vishay.com/docs/85557/ll4148.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "100V 0.15A standard switching diode, MiniMELF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*MiniMELF*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LL4148_0_1"
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LL4148_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+5V"
 			(power global)
 			(pin_numbers
@@ -1074,12 +887,6 @@
 		(uuid "0b5f0b1b-2cef-46f5-ab47-f9323eafb843")
 	)
 	(junction
-		(at 124.46 158.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0f8b58a4-9a6c-4054-a7c0-136338000ad5")
-	)
-	(junction
 		(at 158.75 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1116,12 +923,6 @@
 		(uuid "535682d0-cd63-46ed-81a4-a6ca31d4c004")
 	)
 	(junction
-		(at 95.25 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "725f0bd1-08e1-40e9-9354-f0d6f2308a6a")
-	)
-	(junction
 		(at 114.3 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1138,12 +939,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7e340717-4272-486a-8102-b3353fa2d661")
-	)
-	(junction
-		(at 71.12 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9eeede5d-b807-4e70-9d4c-410f4a4699ae")
 	)
 	(junction
 		(at 114.3 60.96)
@@ -1180,18 +975,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d28d3699-8ac0-4110-a321-673b3ed6a9f3")
-	)
-	(junction
-		(at 124.46 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d7647cc7-b577-4f34-b730-7536d0cfd33d")
-	)
-	(junction
-		(at 83.82 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d94f8a9d-2e68-477a-a759-5eb00123e3eb")
 	)
 	(junction
 		(at 114.3 78.74)
@@ -1339,16 +1122,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 179.07) (xy 124.46 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ca418f1-bce3-4c84-9561-dfc931c07be1")
-	)
-	(wire
-		(pts
 			(xy 109.22 134.62) (xy 95.25 134.62)
 		)
 		(stroke
@@ -1396,16 +1169,6 @@
 			(type default)
 		)
 		(uuid "307ab30e-9332-44a7-bd5e-3253163faac7")
-	)
-	(wire
-		(pts
-			(xy 120.65 179.07) (xy 124.46 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "326b3b6e-85b8-4bc5-8e7d-119606ff3485")
 	)
 	(wire
 		(pts
@@ -1539,16 +1302,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 179.07) (xy 95.25 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7537d976-1f26-4927-b191-bda6b85fcc0f")
-	)
-	(wire
-		(pts
 			(xy 238.76 52.07) (xy 241.3 52.07)
 		)
 		(stroke
@@ -1609,16 +1362,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 179.07) (xy 95.25 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8796b15d-f694-4e0f-af9e-ccca11065ce1")
-	)
-	(wire
-		(pts
 			(xy 251.46 43.18) (xy 251.46 69.85)
 		)
 		(stroke
@@ -1626,16 +1369,6 @@
 			(type default)
 		)
 		(uuid "891e7647-c5d8-4143-bc90-4329ec606975")
-	)
-	(wire
-		(pts
-			(xy 95.25 168.91) (xy 95.25 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b883375-03f6-434e-b4e0-cafdf618a95e")
 	)
 	(wire
 		(pts
@@ -1716,16 +1449,6 @@
 			(type default)
 		)
 		(uuid "a06b7adc-0390-42ec-a199-dd966d2f9b63")
-	)
-	(wire
-		(pts
-			(xy 124.46 168.91) (xy 124.46 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2217de8-57bd-487a-a95b-0bdc305a758f")
 	)
 	(wire
 		(pts
@@ -1879,16 +1602,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 168.91) (xy 124.46 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0f3ac53-510c-43e3-b2a6-1de564ff0ec2")
-	)
-	(wire
-		(pts
 			(xy 114.3 140.97) (xy 114.3 142.24)
 		)
 		(stroke
@@ -1959,16 +1672,6 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 168.91) (xy 95.25 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5e3baad-8231-45c1-ac68-da617868de2d")
-	)
-	(wire
-		(pts
 			(xy 158.75 69.85) (xy 176.53 69.85)
 		)
 		(stroke
@@ -1989,16 +1692,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 133.35) (xy 83.82 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e885abaa-dbba-4b45-84aa-5a40237e8667")
-	)
-	(wire
-		(pts
 			(xy 124.46 158.75) (xy 120.65 158.75)
 		)
 		(stroke
@@ -2016,16 +1709,6 @@
 			(type default)
 		)
 		(uuid "f0df084e-e979-4b89-8db7-40b0f0236617")
-	)
-	(wire
-		(pts
-			(xy 71.12 133.35) (xy 71.12 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5fb9132-6572-4436-8f8f-d51780d38a06")
 	)
 	(wire
 		(pts
@@ -2132,84 +1815,6 @@
 			(justify left)
 		)
 		(uuid "cf433f6b-e134-4c32-9982-a8be4b8eaea2")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 83.82 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0df98cd9-6181-4941-b17b-48b6dae69547")
-		(property "Reference" "#PWR035"
-			(at 83.82 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 83.82 145.9206 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 83.82 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 83.82 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c040ac5-3d83-4ff3-9f2e-81f1966cd18d")
-		)
-		(instances
-			(project "pwm_generator"
-				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
-					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:-5V")
@@ -2443,6 +2048,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 234.95 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "385fd298-bb19-4e69-a35d-3bacc5174669")
 		)
@@ -2525,6 +2141,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C221351"
+			(at 116.84 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 116.84 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2633,97 +2260,6 @@
 			(project "pwm_generator"
 				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
 					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 153.67 80.01 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "17f9f6aa-4409-422e-8d67-d79820a94552")
-		(property "Reference" "R27"
-			(at 153.67 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "33k"
-			(at 153.67 76.2 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 153.67 81.788 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 153.67 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C17633"
-			(at 153.67 80.01 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ee4cd30d-0deb-48a5-9c2f-5005a7bb547b")
-		)
-		(pin "2"
-			(uuid "40b19ebe-5c8c-4f2e-9f15-ba54dcf8ad4e")
-		)
-		(instances
-			(project "pwm_generator"
-				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
-					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -2964,6 +2500,108 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 116.84 158.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b771c75-4c62-40a3-ac92-828575771e18")
+		(property "Reference" "R23"
+			(at 116.84 152.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 116.84 154.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 116.84 156.972 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 116.84 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17414"
+			(at 116.84 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 116.84 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a64bd62a-01fa-43ed-8d86-689868894277")
+		)
+		(pin "2"
+			(uuid "d8788323-37b0-4e4a-aade-7e15c7d3ee64")
+		)
+		(instances
+			(project "pwm_generator"
+				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 107.95 78.74 90)
 		(unit 1)
@@ -3039,6 +2677,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 107.95 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aaf8cfbf-d2e1-47f7-bbfd-0ef77de59569")
 		)
@@ -3049,97 +2698,6 @@
 			(project "pwm_generator"
 				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
 					(reference "C16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 116.84 158.75 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2e41b64a-d86f-49e5-9192-ba584c4ad60a")
-		(property "Reference" "R23"
-			(at 116.84 152.4 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 116.84 154.94 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 116.84 160.528 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 116.84 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C17513"
-			(at 116.84 158.75 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b239529b-b0db-4386-9cf7-5a85cb5c1993")
-		)
-		(pin "2"
-			(uuid "159ad644-c6fe-4f4e-88a6-c33100c81136")
-		)
-		(instances
-			(project "pwm_generator"
-				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
-					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -3213,6 +2771,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C49678"
+			(at 142.24 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 142.24 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3314,6 +2883,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 180.34 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9167f674-765a-4f66-b9cf-5107227f5ce4")
 		)
@@ -3396,6 +2976,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C221351"
+			(at 243.84 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 243.84 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3744,84 +3335,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 71.12 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5b2ebd35-9894-4aab-a8cc-f9a55e5a8ec8")
-		(property "Reference" "#PWR034"
-			(at 71.12 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 71.12 145.9206 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 71.12 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 71.12 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cb6a1337-3211-48db-8493-451c330a7321")
-		)
-		(instances
-			(project "pwm_generator"
-				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
-					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 153.67 69.85 90)
 		(unit 1)
@@ -3887,6 +3400,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C17414"
+			(at 153.67 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 153.67 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -3978,6 +3502,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C17414"
+			(at 217.17 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 217.17 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -4158,6 +3693,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 90.17 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3bdab8f6-ab10-42f2-9695-815f48cd118a")
 		)
@@ -4168,122 +3714,6 @@
 			(project "pwm_generator"
 				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
 					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:LL4148")
-		(at 83.82 137.16 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "632d77e4-7df9-4ea5-8081-5943b3abffda")
-		(property "Reference" "D3"
-			(at 86.36 135.8899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 86.36 138.4299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 88.265 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.vishay.com/docs/85557/ll4148.pdf"
-			(at 83.82 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100V 0.15A standard switching diode, MiniMELF"
-			(at 83.82 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 83.82 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 83.82 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C2128"
-			(at 83.82 137.16 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ff4135af-12c9-40b4-9ec5-24d5cb1440b1")
-		)
-		(pin "2"
-			(uuid "ab402508-7e5f-4518-bcf3-7d0d66f2057a")
-		)
-		(instances
-			(project "pwm_generator"
-				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
-					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -4355,6 +3785,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C4310"
+			(at 129.54 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 129.54 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -4456,6 +3897,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 171.45 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "681c6a3a-9da7-45f2-ac09-09c945526bdf")
 		)
@@ -4547,6 +3999,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 171.45 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4e14511a-7ff4-4247-805a-9446bf3b9169")
 		)
@@ -4557,6 +4020,108 @@
 			(project "pwm_generator"
 				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
 					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77fe4f73-705b-474d-8f0e-3973c0f9a453")
+		(property "Reference" "R27"
+			(at 153.67 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "18k"
+			(at 153.67 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 153.67 81.788 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 153.67 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17506"
+			(at 153.67 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 153.67 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7560029f-5f29-4d0b-9142-3932388aec29")
+		)
+		(pin "2"
+			(uuid "036ffd14-87f3-428f-a80b-a518b7819f02")
+		)
+		(instances
+			(project "pwm_generator"
+				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -4720,121 +4285,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:LL4148")
-		(at 71.12 137.16 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "85d650f8-b1f7-4dfa-a749-9710566a36b6")
-		(property "Reference" "D2"
-			(at 73.66 135.8899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 73.66 138.4299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 75.565 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.vishay.com/docs/85557/ll4148.pdf"
-			(at 71.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100V 0.15A standard switching diode, MiniMELF"
-			(at 71.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 71.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 71.12 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C2128"
-			(at 71.12 137.16 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "740d938d-5253-44e9-8510-146eb499a392")
-		)
-		(pin "2"
-			(uuid "b9d5e0b4-ffeb-4eff-90cf-a57a5462b09a")
-		)
-		(instances
-			(project "pwm_generator"
-				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 177.8 33.02 0)
 		(unit 1)
@@ -4978,6 +4428,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C1790"
+			(at 116.84 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 116.84 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -5158,6 +4619,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 153.67 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1b5d9b45-358e-4eeb-b579-272e97e0e8d2")
 		)
@@ -5168,212 +4640,6 @@
 			(project "pwm_generator"
 				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
 					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 66.04 137.16 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "96afb5d0-d1d7-4195-9493-d4a064a43e6a")
-		(property "Reference" "R19"
-			(at 63.5 135.8899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 63.5 138.4299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 67.818 137.16 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 66.04 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C17513"
-			(at 66.04 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e1b78b67-f2ed-4019-9ab8-86bcd073a8e0")
-		)
-		(pin "2"
-			(uuid "f98a8618-35bd-45cf-8987-602615cae515")
-		)
-		(instances
-			(project "pwm_generator"
-				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:LL4148")
-		(at 116.84 168.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "96c5a69a-6cc1-46e4-aa39-5d021fe10796")
-		(property "Reference" "D4"
-			(at 116.84 162.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 116.84 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 116.84 173.355 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.vishay.com/docs/85557/ll4148.pdf"
-			(at 116.84 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100V 0.15A standard switching diode, MiniMELF"
-			(at 116.84 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 116.84 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 116.84 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C2128"
-			(at 116.84 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ab60efe9-87a6-499c-ae68-2bed1780b410")
-		)
-		(pin "2"
-			(uuid "c2e43223-b325-4622-aabb-08a7efa4f1ba")
-		)
-		(instances
-			(project "pwm_generator"
-				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
-					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -5446,6 +4712,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C221351"
+			(at 180.34 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 180.34 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5639,6 +4916,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 66.04 137.16 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8a625de-353b-464a-ad69-ecb4613a87db")
+		(property "Reference" "R19"
+			(at 68.58 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 68.58 138.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 67.818 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 66.04 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C17414"
+			(at 66.04 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 66.04 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed7c44c4-443b-4eb1-85b9-380d369ddc2d")
+		)
+		(pin "2"
+			(uuid "d8d9dfb6-d03a-4f76-b4c3-eabb3919d0ac")
+		)
+		(instances
+			(project "pwm_generator"
+				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 107.95 60.96 90)
 		(unit 1)
@@ -5704,6 +5085,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C49678"
+			(at 107.95 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 107.95 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -5884,6 +5276,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 60.96 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d408c851-8aaf-4b5e-bbc7-f76db7342217")
 		)
@@ -5975,6 +5378,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 243.84 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8d0727a5-03aa-4c56-935a-bc608d5bb0f9")
 		)
@@ -5985,119 +5399,6 @@
 			(project "pwm_generator"
 				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
 					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:LL4148")
-		(at 116.84 179.07 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c8c52101-9aca-4384-83bf-8c1ce7a3de31")
-		(property "Reference" "D5"
-			(at 116.84 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 116.84 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 116.84 183.515 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.vishay.com/docs/85557/ll4148.pdf"
-			(at 116.84 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100V 0.15A standard switching diode, MiniMELF"
-			(at 116.84 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 116.84 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 116.84 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C2128"
-			(at 116.84 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b33e036b-d7b4-4aca-b877-a4598511412d")
-		)
-		(pin "2"
-			(uuid "627d6acf-1a14-43a4-8cc0-74aa9a387a8b")
-		)
-		(instances
-			(project "pwm_generator"
-				(path "/8c5142ba-d623-44cf-91e0-639551b20541/f7b74be6-6a94-49e5-85ae-7c5edd4c8bcf"
-					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -6337,6 +5638,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 116.84 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "11442b33-f936-4998-9c90-1c5700595edb")
 		)
@@ -6419,6 +5731,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C221351"
+			(at 116.84 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 116.84 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -6529,6 +5852,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 107.95 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "afca6f7a-ee4f-494f-8d1a-722f2f963289")
 		)
@@ -6610,6 +5944,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C49678"
+			(at 107.95 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 107.95 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -6711,6 +6056,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 234.95 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8fd6ffff-bbe0-48e0-84fa-4129360ab5da")
 		)
@@ -6802,6 +6158,17 @@
 				)
 			)
 		)
+		(property "Sim.Device" ""
+			(at 116.84 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3753fd3f-8828-4179-9641-42fd29bf61ed")
 		)
@@ -6883,6 +6250,17 @@
 			)
 		)
 		(property "JLCPCB Part #" "C17414"
+			(at 60.96 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
 			(at 60.96 158.75 90)
 			(hide yes)
 			(show_name no)
