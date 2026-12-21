@@ -430,7 +430,7 @@
         "uuid": "7e4c96a3-79c0-43a3-88bf-0e97d63a78e4"
       }
     ],
-    "used_designators": "#PWR1-47,C1-28,R1-18,U1-10",
+    "used_designators": "#PWR1-66,C1-40,R1-25,U1-14,RV1",
     "variants": []
   },
   "sheets": [
@@ -453,6 +453,10 @@
     [
       "d1aa1da8-d9ca-4390-b984-3c0fa49ede7b",
       "Filter LP U_{C}"
+    ],
+    [
+      "eea90ffb-e036-42cf-bea6-7a8f224976a9",
+      "PID"
     ]
   ],
   "text_variables": {},
